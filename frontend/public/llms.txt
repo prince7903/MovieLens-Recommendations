@@ -1,0 +1,11 @@
+# LLM documentation for www.recommendations.sugandhprince.com
+
+Get personalized movie recommendations, insightful statistics, and watchlist picks based on a user's Letterboxd profile. Discover new favorites and explore film-watching habits. The website was created by Sugandh Kumar Prince, a passionate software developer with expertise in machine learning and web development. Learn more about him at his personal portfolio website, https://www.sugandhprince.com.
+
+## URLs
+- [Letterboxd Movie Recommendations](https://www.recommendations.sugandhprince.com/): Get movie recommendations based on a user's Letterboxd profile.
+- [Letterboxd User Statistics](https://www.recommendations.sugandhprince.com/statistics): View statistics for a user's Letterboxd profile.
+- [Letterboxd Movie Recommendations](https://www.recommendations.sugandhprince.com/watchlist-picker): Get watchlist picks or recommendations based on a user's Letterboxd profile.
+- [Letterboxd Movie Recommendations](https://www.recommendations.sugandhprince.com/frequently-asked-questions): View answers to frequently asked questions about the website.
+- [Letterboxd Movie Recommendations](https://www.recommendations.sugandhprince.com/metrics): View metrics about the website's usage over time.
+- [Letterboxd Movie Recommendations](https://www.recommendations.sugandhprince.com/release-notes): View the release notes for each version of the website.
